@@ -57,9 +57,9 @@ redistribute protected imaging data or trained weights.
 
 Paper citation will be added after publication.
 
-## Contact
+## Questions
 
-Corresponding author: Xianying He, hexianying@zzu.edu.cn.
+Questions and issues can be submitted through the GitHub Issues page.
 
 ## License
 

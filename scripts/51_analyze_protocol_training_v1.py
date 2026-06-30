@@ -339,7 +339,7 @@ def _report(training_df: pd.DataFrame, comparison_df: pd.DataFrame) -> str:
             lines.append(f"5. Accuracy inflation persists in: {names}.")
     else:
         lines.append("5. Accuracy inflation could not be assessed without completed training outputs.")
-    lines.append("6. The analysis further supports task-definition dependence if protocol-specific rows differ materially from the primary paired benchmark despite the same 3D ResNet18 backbone.")
+    lines.append("6. The analysis further supports task definition dependence if protocol-specific rows differ materially from the primary paired benchmark despite the same 3D ResNet18 backbone.")
     lines.append("7. This helps answer reviewer concerns by showing what changes when only the task definition/training cohort is altered, without claiming external method reproduction.")
     lines.append("8. Recommend main text only if Stage B produces a concise, stable message beyond Stage A; otherwise keep Stage B in supplement.")
     lines.append("9. The full Stage B metric matrix and bootstrap intervals are best suited for supplement.")
