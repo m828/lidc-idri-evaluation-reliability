@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and private configuration
+.env
+.venv/
+venv/
+env/
+*.key
+*.pem
+
+# Data and generated artifacts
+data/
+raw_data/
+LIDC-IDRI/
+luna16/
+outputs/
+logs/
+checkpoints/
+artifacts/
+*.dcm
+*.nii
+*.nii.gz
+*.mhd
+*.raw
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+manifest_path: /path/to/manifest.csv
+sample_id_column: sample_id
+patient_id_column: patient_id
+series_uid_column: series_uid
+path_column: patch_path
+task: classification
+label_mode: column
+label_column: label
+weight_column: ""
+split_strategy:
+  type: existing
+  require: true
+data_root: /path/to/project-or-roi-root
+num_workers: 4
+batch_size: 8
+input_size: [64, 64, 64]
+augmentation:
+  enabled: true
+  random_flip: true
+  intensity_shift: true
+  intensity_scale: true
+filter_query: ""
+status_column: ""
+status_value: success

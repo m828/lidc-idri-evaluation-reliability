@@ -1,0 +1,3 @@
+name: weighted_bce_with_logits
+reduction: mean
+weight_column: uncertainty_weight

@@ -1,0 +1,3 @@
+name: bce_with_logits
+reduction: mean
+positive_class_weight: null

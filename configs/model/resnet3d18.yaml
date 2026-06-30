@@ -1,0 +1,4 @@
+name: resnet3d18
+in_channels: 1
+dropout: 0.3
+feature_dim: 512
